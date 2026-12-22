@@ -3,18 +3,18 @@ import { Eyebrow } from './Eyebrow'
 
 const pillars: { title: string; body: string; icon: LucideIcon }[] = [
   {
-    title: 'Zero-Friction Guest Entry',
-    body: 'Guests scan a QR code at the table and start rating immediately—no sign-ups or passwords.',
+    title: 'Instant QR Join',
+    body: 'Guests scan a table QR code and rate right away — no apps, accounts, or printed sheets',
     icon: QrCode,
   },
   {
-    title: 'Curated Event Lifecycle',
-    body: 'Hosts control the exact pouring order and pace of the degustation in real time.',
+    title: 'Host Pacing Control',
+    body: 'Build your lineup fast, switch the active pour live, and reveal blind results on cue.',
     icon: SlidersHorizontal,
   },
   {
-    title: 'Collective Palate Insights',
-    body: 'Aggregate live group ratings and tasting impressions into a memorable post-event summary.',
+    title: 'Automated Recap',
+    body: 'Group ratings and tasting notes come together into a clear summary after the last pour.',
     icon: Users,
   },
 ]
@@ -25,15 +25,13 @@ export function Concept() {
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
         <div className="grid items-end gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div>
-            <Eyebrow tone="dark">Executive Summary</Eyebrow>
+            <Eyebrow tone="dark">WHY USE US</Eyebrow>
             <h2 className="mt-4 font-display text-4xl leading-[1.1] font-medium tracking-tight text-balance text-champagne sm:text-5xl">
-              A shared palate, without the paperwork.
+              Prep faster. Host smoothly. Skip the paper.
             </h2>
           </div>
           <p className="text-base leading-relaxed text-mist sm:text-lg">
-            Traditional tastings still run on messy paper sheets, whispered scores, and a host juggling the
-            order of the pour. TasteWineWith.Me replaces that with a digital, real-time flow: guests join from
-            the table, the host conducts the flight, and the evening closes as one story worth keeping.
+            Stop wasting hours researching wines before every tasting. Let us do the job instead — we know what to look for in red, white, natural, and sparkling wines, using only trusted sources. Get your full lineup ready in minutes.
           </p>
         </div>
 

@@ -29,13 +29,12 @@ export function Hero() {
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pt-12 pb-20 sm:px-8 sm:pt-16 lg:grid-cols-2 lg:gap-16 lg:pt-20 lg:pb-28">
         <div>
-          <Eyebrow tone="dark">Interactive degustation</Eyebrow>
+          <Eyebrow tone="dark">FOR SOMMELIERS & EVENT HOSTS</Eyebrow>
           <h1 className="mt-5 font-display text-[2.65rem] leading-[1.05] font-medium tracking-tight text-balance text-champagne sm:text-6xl lg:text-[4rem]">
-            Elevate Every Pour Into a <span className="italic text-gold">Shared Story.</span>
+            Prep and Host Automated Wine Tastings
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-mist sm:text-lg">
-            An interactive wine degustation platform that turns live tastings into seamless, AI-enriched
-            sensory experiences. Zero friction for guests, effortless control for hosts.
+            Build your wine lineup fast, let guests rate every pour by QR code, and automate live scoring and summaries — no printed sheets or manual tallying.
           </p>
 
           <div className="mt-8 flex flex-col items-start gap-4">
@@ -50,13 +49,13 @@ export function Hero() {
                 aria-hidden="true"
               />
             </a>
-            <p className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-full border border-gold/50 bg-cream/80 px-4 py-2 text-sm text-ink">
-              <QrCode className="size-4 text-burgundy" strokeWidth={1.5} aria-hidden="true" />
-              <span>No app download required</span>
-              <span className="text-burgundy" aria-hidden="true">
+            <p className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-full border border-gold/50 bg-cream/80 px-4 py-2 text-sm leading-none text-ink">
+              <QrCode className="size-4 shrink-0 self-center text-burgundy" strokeWidth={1.5} aria-hidden="true" />
+              <span className="leading-none">No app download required</span>
+              <span className="leading-none text-burgundy" aria-hidden="true">
                 •
               </span>
-              <span>Instant QR join</span>
+              <span className="leading-none">Instant QR join</span>
             </p>
           </div>
         </div>

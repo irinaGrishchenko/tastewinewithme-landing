@@ -3,23 +3,23 @@ import { Eyebrow } from './Eyebrow'
 
 const features: { title: string; body: string; icon: LucideIcon }[] = [
   {
-    title: 'AI-Enriched Wine Profiles',
-    body: 'Automatic region, varietal, and tasting profile enrichment.',
+    title: 'Auto-Filled Wine Profiles',
+    body: 'Enter the winery and vintage — region, grape variety, and tasting notes fill in automatically.',
     icon: Grape,
   },
   {
-    title: 'Smart Sentiment Synthesis',
-    body: 'AI aggregates dozens of raw guest comments into clear flavor consensus while protecting data integrity.',
+    title: 'Clear Group Summary',
+    body: 'Dozens of scattered guest comments turn into one readable takeaway of what the room loved most.',
     icon: Sparkles,
   },
   {
     title: 'Live Leaderboard & Reveal',
-    body: "Dramatic final reveal of the group's favorite bottle once the tasting concludes.",
+    body: "Keep blind scores hidden until the end, then reveal the group's favorite bottle together.",
     icon: Trophy,
   },
   {
-    title: 'Mobile-First Table UX',
-    body: 'Designed specifically for one-handed use while holding a wine glass.',
+    title: 'One-Handed Mobile Design',
+    body: 'Clean, simple buttons made to tap easily while holding a wine glass.',
     icon: Smartphone,
   },
 ]
@@ -29,14 +29,12 @@ export function Capabilities() {
     <section id="ai-sommelier" className="theme-dark relative overflow-hidden bg-pinot text-champagne">
       <div aria-hidden="true" className="pointer-events-none absolute -top-24 left-1/2 size-[34rem] -translate-x-1/2 rounded-full bg-gold/10 blur-3xl" />
       <div className="relative mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
-        <Eyebrow tone="dark">AI Sommelier</Eyebrow>
+        <Eyebrow tone="dark">BUILT FOR LIVE TASTINGS</Eyebrow>
         <h2 className="mt-4 max-w-2xl font-display text-4xl leading-[1.1] font-medium tracking-tight text-balance text-champagne sm:text-5xl">
-          A sommelier who listens to the room.
+          Everything you need at the table.
         </h2>
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-mist sm:text-lg">
-          AI gives every bottle its region, varietal, and profile, then gathers the table’s impressions
-          into one lucid summary — precise enough to keep, light enough to stay out of the pour. The
-          sommelier can switch the model from the list available for generating that text.
+          Every bottle gets its region, grape variety, and tasting profile automatically. After the last pour, dozens of guest notes turn into one clear recap — ready to share with the room.
         </p>
 
         <ul className="mt-12 grid gap-5 sm:grid-cols-2">

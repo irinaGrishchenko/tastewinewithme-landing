@@ -3,18 +3,18 @@ import { Eyebrow } from './Eyebrow'
 
 const steps: { label: string; body: string; icon: LucideIcon }[] = [
   {
-    label: 'Act as the sommelier',
-    body: 'Build the tasting flight and set the serving order. Vintage, winery, drinking window, and major critics’ scores are written by AI from trusted sources only. The sommelier can adjust any of that text.',
+    label: 'Set up the tasting',
+    body: 'Just add the winery, vintage, and serving order. We will fill in the drinking window, tasting notes, and critic scores from trusted sources — fully editable anytime.',
     icon: Wine,
   },
   {
-    label: 'Act as a guest',
-    body: 'Join via QR code, explore bottle profiles, and submit blind or open ratings and sensory notes.',
+    label: 'Guests join by QR',
+    body: 'No apps or sign-ups. Guests scan the code at the table, browse bottle profiles, and submit blind or open scores and tasting notes.',
     icon: QrCode,
   },
   {
-    label: 'See every rating',
-    body: 'In the end, each bottle shows the guests’ scores, gathered into one summary of the night.',
+    label: "See the group's favorite",
+    body: 'When the last glass is poured, every bottle reveals its live ratings, gathered into one clean summary of the night.',
     icon: Sparkles,
   },
 ]
@@ -23,9 +23,9 @@ export function HowItWorks() {
   return (
     <section id="how-it-works" className="border-t border-gold/20">
       <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
-        <Eyebrow tone="dark">How It Works</Eyebrow>
+        <Eyebrow tone="dark">HOW IT WORKS</Eyebrow>
         <h2 className="mt-4 max-w-3xl font-display text-4xl leading-[1.1] font-medium tracking-tight text-balance text-champagne sm:text-5xl">
-          Dive headfirst into the tasting. Let the AI do the calculus.
+          Focus on the event. Let us handle the rest.
         </h2>
 
         <ol className="mt-16 space-y-14 md:space-y-20" aria-label="How a tasting works">
